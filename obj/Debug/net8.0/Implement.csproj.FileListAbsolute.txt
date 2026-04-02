@@ -1,0 +1,14 @@
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\Implement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\Implement.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\Implement.AssemblyInfo.cs
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\Implement.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\bin\Debug\net8.0\Implement.exe
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\bin\Debug\net8.0\Implement.deps.json
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\bin\Debug\net8.0\Implement.runtimeconfig.json
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\bin\Debug\net8.0\Implement.dll
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\bin\Debug\net8.0\Implement.pdb
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\Implement.dll
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\refint\Implement.dll
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\Implement.pdb
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\Implement.genruntimeconfig.cache
+C:\Users\Classtime.PC_3_506_5\Desktop\Implement\obj\Debug\net8.0\ref\Implement.dll

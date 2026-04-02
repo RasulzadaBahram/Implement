@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\actions\\teacheraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:actions\\teacheraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\actions\\subjectaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:actions\\subjectaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\iaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:iaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|c:\\users\\classtime.pc_3_506_5\\desktop\\implement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0970071-0B99-4277-95F5-79BFEF8560B5}|Implement.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SubjectAction.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Actions\\SubjectAction.cs",
+              "RelativeDocumentMoniker": "Actions\\SubjectAction.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Actions\\SubjectAction.cs",
+              "RelativeToolTip": "Actions\\SubjectAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:23:05.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeacherAction.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Actions\\TeacherAction.cs",
+              "RelativeDocumentMoniker": "Actions\\TeacherAction.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Actions\\TeacherAction.cs",
+              "RelativeToolTip": "Actions\\TeacherAction.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:02:09.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Subject.cs",
+              "RelativeToolTip": "Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:49:02.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAction.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\IAction.cs",
+              "RelativeDocumentMoniker": "IAction.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\IAction.cs",
+              "RelativeToolTip": "IAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:46:46.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "Models\\Group.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Group.cs",
+              "RelativeToolTip": "Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:46:33.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:46:28.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Models\\Teacher.cs",
+              "RelativeToolTip": "Models\\Teacher.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:46:23.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_3_506_5\\Desktop\\Implement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwCsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:46:06.298Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
